@@ -1,6 +1,6 @@
-# Abigail Muthoni Wagura
+# Hi, I'm Abigail 👋
 
-Mathematics & Computer Science at JKUAT, Nairobi. I like building autonomous systems and then trying to break them: finding where they fail, bounding what they're allowed to do, and checking that a learned policy does what I think it does.
+I study Mathematics and Computer Science at JKUAT in Nairobi. I like building autonomous systems and then trying to break them: finding where they fail, bounding what they're allowed to do, and checking that a learned policy does what I think it does.
 
 ## Research
 
@@ -31,12 +31,6 @@ How should a mobile-money agent rebalance cash and float without hitting ruin? I
 - Edu-Learn, lead-tracker, water-meter: earlier full-stack work
 
 </details>
-
-## Talks and recognition
-
-- Speaker, DevFest Nairobi 2026: 45-minute talk on designing agentic AI interfaces, covering edge-case proofing and accessibility
-- Top 40 of 350+ teams, Qhala Agentic AI Design Challenge 2026
-- UI/UX Co-Lead, GDG JKUAT
 
 ## Stack
 
